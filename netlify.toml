@@ -1,0 +1,14 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+  external_node_modules = ["pdfjs-dist"]
+  # Force Netlify to package PDF.js runtime assets used by its fake worker.
+  included_files = ["node_modules/pdfjs-dist/legacy/build/**"]
+
+[[redirects]]
+  from = "/"
+  to = "/.netlify/functions/generate"
+  status = 200

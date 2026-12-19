@@ -1,0 +1,21 @@
+{
+  "name": "netlify-google-drive-pdf-html",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "netlify dev",
+    "deploy": "netlify deploy --prod"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.5.0",
+    "cheerio": "^1.1.2",
+    "pdfjs-dist": "^5.4.394",
+    "@napi-rs/canvas": "^0.1.80"
+  },
+  "devDependencies": {
+    "netlify-cli": "^23.10.0"
+  }
+}
